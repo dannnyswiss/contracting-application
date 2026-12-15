@@ -1,0 +1,20 @@
+{
+  "name": "contracting-website",
+  "version": "2.0.0",
+  "description": "A one-page contracting website served with Express",
+  "main": "app.js",
+  "author": "Daniel Swiss",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "express": "^5.3.0"
+  }
+}

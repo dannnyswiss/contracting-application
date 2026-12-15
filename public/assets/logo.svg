@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 64">
+  <rect width="330" height="64" rx="8" fill="#fff"/>
+  <rect width="64" height="64" rx="8" fill="#c00"/>
+  <path d="M10 34 32 14l22 20h-7v18H17V34z" fill="#fff"/>
+  <text x="78" y="41" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#222">Contracting Co.</text>
+</svg>
